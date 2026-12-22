@@ -1,6 +1,6 @@
 # Arquitetura Medallion Orquestrada para Preparação de Conjuntos de Dados de Instrução: Engenharia e Governança de Logs Operacionais
 
-Repositório oficial dos notebooks e experimentos do Trabalho de Conclusão de Curso em Ciência da Computação na **CESAR School**.
+Repositório dos notebooks e experimentos do Trabalho de Conclusão de Curso em Ciência da Computação na **CESAR School**.
 
 - **Autora:** Maria Luiza Calife Durão de Figueiredo (`mlcdf@cesar.school`)
 - **Orientador:** Prof. Dr. Carlos Diego Cavalcanti Pereira (`cdcp@cesar.school`)
